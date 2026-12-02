@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <g transform="rotate(-11 15 16)">
+    <!-- Sunlit active steam wisps -->
+    <path d="M11.5 6.2C11.5 4.5 13 3.7 12.5 2" stroke="#D4943A" stroke-width="1.85" stroke-linecap="round"/>
+    <path d="M16.5 5.6C16.5 3.9 18 3.1 17.5 1.5" stroke="#C86D4B" stroke-width="1.85" stroke-linecap="round"/>
+    <!-- Saucer -->
+    <ellipse cx="14.5" cy="26.5" rx="10.5" ry="2.4" fill="#FBEBD2" stroke="#231B15" stroke-width="1.75"/>
+    <!-- Warm golden cup body -->
+    <path d="M6.5 11.5H22.5V18.5C22.5 22.6421 19.1421 26 15 26H14C9.85786 26 6.5 22.6421 6.5 18.5V11.5Z" fill="#E9B96E" stroke="#231B15" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Cup handle -->
+    <path d="M22.5 13.5H24.75C26.2688 13.5 27.5 14.7312 27.5 16.25C27.5 17.7688 26.2688 19 24.75 19H22.5" stroke="#231B15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Espresso crema -->
+    <ellipse cx="14.5" cy="11.5" rx="8" ry="2.4" fill="#7D491E" stroke="#231B15" stroke-width="1.6"/>
+    <!-- Cream latte heart -->
+    <path d="M12.3 11.4C13.05 10.8 14 10.8 14.5 11.4C15 10.8 15.95 10.8 16.7 11.4C16.7 12.18 14.5 13.05 14.5 13.05C14.5 13.05 12.3 12.18 12.3 11.4Z" fill="#FBF8F3"/>
+  </g>
+</svg>

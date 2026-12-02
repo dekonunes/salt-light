@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <!-- Warm steam wisps -->
+  <path d="M11.5 6.8C11.5 5.2 12.9 4.4 12.5 2.8" stroke="#D4943A" stroke-width="1.65" stroke-linecap="round"/>
+  <path d="M16.5 6.2C16.5 4.6 17.9 3.8 17.5 2.2" stroke="#5D7463" stroke-width="1.65" stroke-linecap="round"/>
+  <!-- Saucer -->
+  <ellipse cx="14.5" cy="26.5" rx="10.5" ry="2.4" fill="#F2E8D8" stroke="#231B15" stroke-width="1.75"/>
+  <!-- Ceramic cup body -->
+  <path d="M6.5 11.5H22.5V18.5C22.5 22.6421 19.1421 26 15 26H14C9.85786 26 6.5 22.6421 6.5 18.5V11.5Z" fill="#FBF8F3" stroke="#231B15" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Cup handle -->
+  <path d="M22.5 13.5H24.75C26.2688 13.5 27.5 14.7312 27.5 16.25C27.5 17.7688 26.2688 19 24.75 19H22.5" stroke="#231B15" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Botero crema top -->
+  <ellipse cx="14.5" cy="11.5" rx="8" ry="2.4" fill="#C48232" stroke="#231B15" stroke-width="1.6"/>
+  <!-- Latte heart -->
+  <path d="M12.3 11.45C13.05 10.85 14 10.85 14.5 11.45C15 10.85 15.95 10.85 16.7 11.45C16.7 12.2 14.5 13.05 14.5 13.05C14.5 13.05 12.3 12.2 12.3 11.45Z" fill="#FBF8F3"/>
+</svg>
